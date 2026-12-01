@@ -1,0 +1,1521 @@
+<!DOCTYPE html>
+<html lang="en">
+  <link rel="icon" type="image/png" href="favicon.png">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   YooYeon Guide
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;family=Press+Start+2P&amp;display=swap" rel="stylesheet"/>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="topbar">
+   <a class="brand" href="index.html">
+    <img alt="" class="brand-bunny" src="assets/icon-bunny.png"/>
+    <span>
+     YOOYEON
+     <span class="brand-heart">
+      ♥
+     </span>
+    </span>
+   </a>
+   <input class="menu-check" id="menu-check" type="checkbox"/>
+   <label aria-label="Toggle navigation" class="menu-toggle" for="menu-check">
+    ☰
+   </label>
+   <nav class="nav-links">
+    <a href="index.html">
+     Home
+    </a>
+    <a href="commands.html">
+     Commands
+    </a>
+    <a href="cards.html">
+     Cards
+    </a>
+    <a href="economy.html">
+     Economy
+    </a>
+    <a href="trade.html">
+     Trade &amp; Shop
+    </a>
+    <a href="kofi.html">
+     Ko-fi
+    </a>
+   </nav>
+   <a class="invite-button" href="https://discord.gg/yooyeonbot" rel="noopener" target="_blank">
+    Join Support Server ↗
+   </a>
+  </header>
+  <main>
+   <section class="page-hero">
+    <p class="eyebrow">
+     YOOYEON GUIDE
+    </p>
+    <h1>
+     Command Guide
+    </h1>
+    <p>
+     All commands sorted in below sections, click a category to view its commands. You can also search for a command by name or description using the search bar below.
+    </p>
+   </section>
+   <div class="command-search-wrap">
+    <label for="command-search">
+     Find a command
+    </label>
+    <input autocomplete="off" id="command-search" placeholder="Search .profile, .drop, .inventory..." type="search"/>
+   </div>
+   <section aria-label="Command categories" class="command-hub">
+    <div class="hub-heading">
+     <span class="eyebrow">
+      PICK A SECTION
+     </span>
+     <h2>
+      Command Library
+     </h2>
+     <p>
+      Choose a category to open its commands in a focused window.
+     </p>
+    </div>
+    <div class="command-category-grid" id="command-category-grid">
+    </div>
+   </section>
+   <section aria-live="polite" class="search-results-panel" hidden="" id="search-results-panel">
+    <div class="search-results-heading">
+     <h2>
+      Search results
+     </h2>
+     <span id="search-result-count">
+     </span>
+    </div>
+    <div id="search-results-list">
+    </div>
+   </section>
+   <div aria-hidden="true" hidden="" id="command-data-bank">
+    <section class="guide-section" id="account">
+     <div class="section-heading">
+      <span>
+       01 / FIRST STEPS
+      </span>
+      <h2>
+       Account &amp; Drops
+      </h2>
+      <p>
+       Start your account, claim cards and keep track of cooldowns.
+      </p>
+     </div>
+     <div class="two-col">
+      <article class="guide-card">
+       <h3>
+        Getting started
+       </h3>
+       <div class="command">
+        <code>
+         .start
+        </code>
+        <p>
+         Starts your YooYeon account. This is a one-time command and must be used before the rest of YooYeon becomes available.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .d / .dr / .drop
+        </code>
+        <p>
+         Drops 3 cards. The player who created the drop receives priority when choosing their card. Afterwards, other players may claim the remaining cards. When the claiming period finishes, a summary displays the results.
+        </p>
+       </div>
+       <div class="tip">
+        Claiming a card from another player's drop has its own 5-minute Drop Steal cooldown.
+       </div>
+       <div class="command">
+        <code>
+         .gatekeep / .gk
+        </code>
+        <p>
+         Claims all 3 cards from your drop, but only if no card has been claimed yet. Cooldown: 7 days.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .daily
+        </code>
+        <p>
+         Gives 1 card and 400
+         <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+         daily. Maintaining your daily streak increases the
+         <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+         reward by 50
+         <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+         for every additional streak day. Daily
+         <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+         cannot exceed the 10,000
+         <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+         limit.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .weekly
+        </code>
+        <p>
+         Gives 3 different cards and 2,500
+         <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+         weekly.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .cd / .cooldowns
+        </code>
+        <p>
+         Displays your YooYeon cooldowns, including Drop, Drop Steal, Daily, Weekly and Booster Drop. Available in the Support Server only.
+        </p>
+       </div>
+      </article>
+      <article class="guide-card">
+       <h3>
+        Special drops
+       </h3>
+       <div class="command">
+        <code>
+         .bd / .bdrop
+        </code>
+        <p>
+         Upgraded BOOSTER WAV version of .drop, with significantly improved rarity rates. MYTHIC drop rate is the same as .drop to ensure fairness.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .kd / .kdrop
+        </code>
+        <p>
+         Upgraded SUPPORTER WAV (Ko-fi) version of .drop. Has a 10-minute cooldown and always has an active MYTHIC pool, including past events. It can drop regular cards too. Drop rates follow Booster Drop's active event rates.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .kclaim
+        </code>
+        <p>
+         Claims the monthly COC cards and COMO included with your Ko-fi supporter tier.
+        </p>
+       </div>
+       <div class="tip">
+        Booster Drop and Ko-fi Drop require the corresponding server roles and can only be used in the Support Server.
+       </div>
+      </article>
+     </div>
+    </section>
+    <section class="guide-section" id="currency">
+     <div class="section-heading">
+      <span>
+       02 / CURRENCY
+      </span>
+      <h2>
+       <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+        COMO &amp; Savings
+      </h2>
+      <p>
+       Your wallet, transfers and protected savings.
+      </p>
+     </div>
+     <div class="two-col">
+      <article class="guide-card">
+       <h3>
+        <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+       </h3>
+       <div class="command">
+        <code>
+         .balance / .bal [user]
+        </code>
+        <p>
+         Displays your current
+         <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+         balance. Mentioning another player displays that player's available wallet balance.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .pay [user] [amount]
+        </code>
+        <p>
+         Pays the selected amount of
+         <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+         from your balance to another player.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .void [code] [amount] [code] [amount] ...
+        </code>
+        <p>
+         Permanently removes cards from your inventory in exchange for
+         <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+         . Multiple code and amount pairs can be included.
+        </p>
+       </div>
+      </article>
+      <article class="guide-card">
+       <h3>
+        Savings
+       </h3>
+       <p class="intro">
+        Savings lets you separate
+        <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+        from your normal wallet.
+        <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+        stored in Savings is protected from ordinary purchases and spending. Savings earns 0.01% interest every day.
+       </p>
+       <div class="command">
+        <code>
+         .savings
+        </code>
+        <p>
+         Displays your Savings balance and information.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .savings add [amount]
+        </code>
+        <p>
+         Transfers
+         <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+         from your wallet into Savings.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .savings remove [amount]
+        </code>
+        <p>
+         Transfers
+         <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+         from Savings back into your wallet.
+        </p>
+       </div>
+      </article>
+     </div>
+    </section>
+    <section class="guide-section" id="collection">
+     <div class="section-heading">
+      <span>
+       03 / COLLECTION
+      </span>
+      <h2>
+       Inventory &amp; Collection Commands
+      </h2>
+      <p>
+       Find cards, filter your inventory and track collection progress.
+      </p>
+     </div>
+     <div class="two-col">
+      <article class="guide-card">
+       <h3>
+        View &amp; inventory
+       </h3>
+       <div class="command">
+        <code>
+         .v / .view [code]
+        </code>
+        <p>
+         Displays a card you currently own, including its information, card level and any personal note or Deco applied to it.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         /Code_check [Code]
+        </code>
+        <p>
+         Checks if a code exists and previews its card, even when unowned. Can be used by boosters to check existing codes or by players who want to view cards they do not own.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .i / .inv / .inventory [Group/Idol/Rarity/@username/User ID]
+        </code>
+        <p>
+         Displays filtered cards owned by you or another player.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .i / .inv / .inventory [filter] dupes
+        </code>
+        <p>
+         Views only cards matching the filters that you own duplicates of.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .avoid
+        </code>
+        <p>
+         Displays your Avoid list.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .avoid add [idol name]
+        </code>
+        <p>
+         Adds an idol to your Avoid list. Avoided idols are excluded from random card rewards.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .avoid remove [idol name]
+        </code>
+        <p>
+         Removes an idol from your Avoid list.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .avoid clear
+        </code>
+        <p>
+         Removes all idols from your Avoid list.
+        </p>
+       </div>
+       <div class="tip">
+        If multiple idols share the same name, YooYeon will require the group name.
+       </div>
+      </article>
+      <article class="guide-card">
+       <h3>
+        Wishlist &amp; progress
+       </h3>
+       <div class="command">
+        <code>
+         .wishlist
+        </code>
+        <p>
+         Displays your Wishlist.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .wishlist [code] [code] ...
+        </code>
+        <p>
+         Adds or removes one or multiple cards from your Wishlist. Wishlisted cards are marked with ✨ in inventories, drops and other commands.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .prog / .progress [group/idol/rarity/regular/@user]
+        </code>
+        <p>
+         Displays progress matching the selected filters. Multiple filters can be combined.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .collections [group/idol/rarity]
+        </code>
+        <p>
+         Visually displays the full collection for a group or idol. Cards you own appear normally, while cards you do not own are shown in grayscale.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .grid [idol name]
+        </code>
+        <p>
+         Displays the cards required to complete an idol's Grid.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .grids [Group/Completed/Incomplete]
+        </code>
+        <p>
+         Shows all available grids.
+        </p>
+       </div>
+       <div class="tip">
+        Completing the required regular set lets you claim that idol's UNIQUE card. UNIQUE cards are one-time completion rewards and cannot be obtained through other commands. After claiming, the regular cards can be traded without losing the UNIQUE card. The UNIQUE card itself can also be traded.
+       </div>
+      </article>
+     </div>
+    </section>
+    <section class="guide-section" id="trading">
+     <div class="section-heading">
+      <span>
+       04 / CARD MANAGEMENT
+      </span>
+      <h2>
+       Trading, Notes, Albums &amp; Folders
+      </h2>
+      <p>
+       Trade and organise your collection.
+      </p>
+     </div>
+     <div class="two-col">
+      <article class="guide-card">
+       <h3>
+        Trading &amp; notes
+       </h3>
+       <div class="command">
+        <code>
+         .gift / .g [user] [codes]
+        </code>
+        <p>
+         Gifts cards from your inventory to another player.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .mgift / .mg [Idol/Group]
+        </code>
+        <p>
+         Massgifts every card matching the filters.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .mgift / .mg [Idol/Group] keep X
+        </code>
+        <p>
+         Massgifts every matching card while keeping X copies in your inventory.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .note add [code] "[note]"
+        </code>
+        <p>
+         Adds a personal note to one of your cards. The note is visible when you use .view on that card.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .note remove [code]
+        </code>
+        <p>
+         Removes your personal note from the card.
+        </p>
+       </div>
+      </article>
+      <article class="guide-card">
+       <h3>
+        Albums &amp; folders
+       </h3>
+       <p class="intro">
+        Albums display up to 6 of your favourite cards per page. Creating an album costs 1,000
+        <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+        . You may create multiple albums.
+       </p>
+       <div class="command">
+        <code>
+         .albums
+        </code>
+        <p>
+         Lists all your created albums.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .album [album name]
+        </code>
+        <p>
+         Displays the album and its cards.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .album create [album name]
+        </code>
+        <p>
+         Creates a new album for 1,000
+         <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+         .
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .album add/remove [album name] [codes]
+        </code>
+        <p>
+         Adds or removes one or multiple owned cards.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .album rename [old name] [new name]
+        </code>
+        <p>
+         Renames an album.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .album delete [album name]
+        </code>
+        <p>
+         Deletes the album. The cards remain in your inventory.
+        </p>
+       </div>
+       <hr/>
+       <p class="intro">
+        Folders organise groups of cards without removing them from your inventory. You may create multiple folders.
+       </p>
+       <div class="command">
+        <code>
+         .folders / .folder [folder name]
+        </code>
+        <p>
+         Displays all folders / opens a selected folder.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .folder create [folder name]
+        </code>
+        <p>
+         Creates a new folder.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .folder add/remove [folder name] [codes]
+        </code>
+        <p>
+         Adds or removes cards from a folder.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .folder rename [old name] [new name]
+        </code>
+        <p>
+         Renames a folder.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .folder delete [folder name]
+        </code>
+        <p>
+         Deletes the folder. Cards stay in your inventory.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .folder hide/unhide [folder name]
+        </code>
+        <p>
+         Hides or restores a folder and its cards in your Inventory. Hidden folders remain privately viewable by their owner. Hiding does not remove or delete cards.
+        </p>
+       </div>
+      </article>
+     </div>
+    </section>
+    <section class="guide-section" id="profile">
+     <div class="section-heading">
+      <span>
+       05 / PROFILE &amp; RANK
+      </span>
+      <h2>
+       Profiles, Ranks &amp; Rewards
+      </h2>
+      <p>
+       Customise your profile and work your way up YooYeon's ranks.
+      </p>
+     </div>
+     <div class="two-col">
+      <article class="guide-card">
+       <h3>
+        Profile &amp; badges
+       </h3>
+       <div class="command">
+        <code>
+         .profile [user]
+        </code>
+        <p>
+         Displays your YooYeon profile. Mentioning another player displays their profile instead.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .profile edit
+        </code>
+        <p>
+         Opens the private Profile Editor. Customise your bio, banner, colours, text colour and favourite cards.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .favcards / .favs / .fav [codes]
+        </code>
+        <p>
+         Shortcut for adding favourite cards to your profile. You can select up to 3 owned cards.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .favs remove [codes]
+        </code>
+        <p>
+         Removes selected cards from your profile.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .favs remove all
+        </code>
+        <p>
+         Removes all your favourite cards from your profile.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .stats [user]
+        </code>
+        <p>
+         Displays detailed statistics about your YooYeon account.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .badges
+        </code>
+        <p>
+         Views all owned and unowned badges. There are Rank and Event completion badges. Up to 4 badges can be added to your profile with .profile edit.
+        </p>
+       </div>
+      </article>
+      <article class="guide-card">
+       <h3>
+        🏅 Rank &amp; rewards
+       </h3>
+       <p class="intro">
+        Rank measures collection progression, not leaderboard position. It is determined by how many different cards you currently own from the required rarities. Copies do not count.
+       </p>
+       <div class="command">
+        <code>
+         .rank
+        </code>
+        <p>
+         Displays your current Rank, the cards required for it and your progress toward the next Rank. Reaching a Rank grants the corresponding Rank role in the server.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .reward
+        </code>
+        <p>
+         Players in MOON, SUN, NEPTUNE and ZENITH can claim a Rank reward every 30 days. Higher Ranks receive better cards, more total cards and more
+         <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+         .
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .zreward [code]
+        </code>
+        <p>
+         ZENITH-exclusive command for qualifying players. Claim any card in the bot as a reward, excluding UNIQUE and CUSTOM. Cooldown: 1 month.
+        </p>
+       </div>
+       <p class="intro">
+        <b>
+         Rank order, lowest to highest:
+        </b>
+        WAV V, WAV IV, WAV III, WAV II, WAV I, MOON IV, MOON III, MOON II, MOON I, SUN III, SUN II, SUN I, NEPTUNE II, NEPTUNE I, ZENITH.
+       </p>
+       <table class="value-table">
+        <thead>
+         <tr>
+          <th>
+           Rank
+          </th>
+          <th>
+           Reward
+          </th>
+         </tr>
+        </thead>
+        <tbody>
+         <tr>
+          <td>
+           MOON
+          </td>
+          <td>
+           1 card + 5,000
+           <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+          </td>
+         </tr>
+         <tr>
+          <td>
+           SUN
+          </td>
+          <td>
+           3 cards + 10,000
+           <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+          </td>
+         </tr>
+         <tr>
+          <td>
+           NEPTUNE
+          </td>
+          <td>
+           3 cards + 15,000
+           <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+          </td>
+         </tr>
+         <tr>
+          <td>
+           ZENITH
+          </td>
+          <td>
+           6 cards + 20,000
+           <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+          </td>
+         </tr>
+        </tbody>
+       </table>
+      </article>
+     </div>
+    </section>
+    <section class="guide-section" id="shops">
+     <div class="section-heading">
+      <span>
+       06 / SHOPS &amp; CUSTOMISATION
+      </span>
+      <h2>
+       Shops, Decos &amp; Packs
+      </h2>
+      <p>
+       Buy, sell and personalise cards.
+      </p>
+     </div>
+     <div class="two-col">
+      <article class="guide-card">
+       <h3>
+        Player shops
+       </h3>
+       <p class="intro">
+        Every player can create their own card shop for 5,000
+        <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+        . Each shop receives its own Shop ID. Other players use this ID when viewing a shop or purchasing.
+       </p>
+       <div class="command">
+        <code>
+         .shop
+        </code>
+        <p>
+         Displays your own shop.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .shop [shop id]
+        </code>
+        <p>
+         Displays another player's shop.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .shop [shop id] [idol/group]
+        </code>
+        <p>
+         Filters a player's shop.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .shops [Idol/Group/Rarity/Code]
+        </code>
+        <p>
+         Searches for cards across all existing player shops.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .shop create [shop name]
+        </code>
+        <p>
+         Creates your shop for 5,000
+         <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+         .
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .shop rename [new name]
+        </code>
+        <p>
+         Changes your shop's name.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .shop add [code] [price] [copies]
+        </code>
+        <p>
+         Adds cards to your shop. Overpriced cards are automatically blocked by YooYeon.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .shop remove [code] / .shop remove all
+        </code>
+        <p>
+         Removes a card / moves all cards from your shop back to your inventory.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .shop delete
+        </code>
+        <p>
+         Deletes your shop.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .buy [shop id] [code] [copies]
+        </code>
+        <p>
+         Buys cards from another player's shop.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .yyshop
+        </code>
+        <p>
+         Views YooYeon's current Shop. It is automatically updated and sent in the ✦﹒yooyeon-shop channel.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .yyshop buy [code] [amount]
+        </code>
+        <p>
+         Buys a card from YooYeon's shop.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .yyshop reminder set (ping)
+        </code>
+        <p>
+         Sets up notifications for all YooYeon Shop rotations.
+        </p>
+       </div>
+      </article>
+      <article class="guide-card">
+       <h3>
+        Decos &amp; packs
+       </h3>
+       <p class="intro">
+        Decos are collectible designs that can be purchased and applied on top of your cards to customise their appearance. To view deco available in the bot, please go to trade & shops. 
+       </p>
+       <div class="command">
+        <code>
+         .decos / .deco shop
+        </code>
+        <p>
+         Displays your owned Decos / opens the Deco Shop with available designs and prices.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .deco view [name]
+        </code>
+        <p>
+         Previews a Deco you do not own.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .deco test [name] [code]
+        </code>
+        <p>
+         Tests a Deco you do not own on a card you own.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .deco buy [name]
+        </code>
+        <p>
+         Buys one copy of a Deco using
+         <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+         .
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .deco apply [name] [code]
+        </code>
+        <p>
+         Applies a Deco to a card.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .deco remove [code]
+        </code>
+        <p>
+         Removes the currently applied Deco from a card.
+        </p>
+       </div>
+       <hr/>
+       <p class="intro">
+        Packs are bundles of cards with specific guaranteed rarities.
+       </p>
+       <div class="command">
+        <code>
+         .packs / .pack shop
+        </code>
+        <p>
+         Displays your owned Packs / displays the Pack Shop.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .pack buy [pack] [quantity]
+        </code>
+        <p>
+         Buys one or multiple Packs.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .pack gift [@user] [pack] [amount]
+        </code>
+        <p>
+         Gifts your owned Packs to another player.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .pack open [pack/all] or [pack + amount/all]
+        </code>
+        <p>
+         Opens owned Packs. Cards are immediately added to your inventory.
+        </p>
+       </div>
+       <div class="tip">
+        Packs that include MYTHIC can reward non-public MYTHIC cards from current and older events. Packs can be earned through the Pack Shop, Challenges or Training Milestones.
+       </div>
+      </article>
+     </div>
+    </section>
+    <section class="guide-section" id="activities">
+     <div class="section-heading">
+      <span>
+       07 / ACTIVITIES
+      </span>
+      <h2>
+       Arcade, Challenges, Reminders &amp; Leaderboards
+      </h2>
+      <p>
+       Some extra commands. 
+      </p>
+     </div>
+     <div class="two-col">
+      <article class="guide-card">
+       <h3>
+        🕹️ Games &amp; challenges
+       </h3>
+       <p class="intro">
+        YooYeon has randomised Daily and Weekly challenges. Rewards are based on difficulty. Daily challenges consist of 3 challenges that are different for every player and change daily. Weekly challenges consist of 7 challenges that are the same for every player and change weekly. YooYeon sends a DM for every completed challenge.
+       </p>
+       <div class="command">
+        <code>
+         .challenges
+        </code>
+        <p>
+         Views your Daily and Weekly challenges along with their rewards.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .arcade
+        </code>
+        <p>
+         Opens the YooYeon Arcade hub. It displays all available games and their cooldowns.
+        </p>
+       </div>
+       <p class="intro">
+        Use the HOW TO PLAY? button at the Arcade to select a game and view its rules.
+       </p>
+       <div class="command">
+        <code>
+         .events
+        </code>
+        <p>
+         See which events are currently active.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .training
+        </code>
+        <p>
+         Assigns cards to 3 slots and sends them into training sessions to earn XP and level them up. Longer sessions earn more XP. Higher-value cards need more XP.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .perform / .performance
+        </code>
+        <p>
+         Uses levelled cards to perform and earn rewards. Each performance lasts 12 hours. Higher rarity and level earn more rewards. Cards currently training cannot perform.
+        </p>
+       </div>
+      </article>
+      <article class="guide-card">
+       <h3>
+        🔔 Reminders &amp; leaderboard
+       </h3>
+       <div class="command">
+        <code>
+         .reminder set [command] [ping/DM]
+        </code>
+        <p>
+         Activates permanent DM reminders or PING reminders for when a command becomes available again. Ping reminders always send in the same channel where the reminders were set.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .reminder remove [command]
+        </code>
+        <p>
+         Disables the permanent reminder.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .reminder set all [Ping/DM]
+        </code>
+        <p>
+         Enables all reminders.
+        </p>
+       </div>
+       <p class="intro">
+        <b>
+         Supported reminders:
+        </b>
+        Drop, Bdrop (Support Server only), Kdrop (Support Server only), Daily, Weekly, Spin, Gti, Gtg, Memory, Huntgame, Chaingame, Draftgame, Vaultgame, Training, Performance and Gatekeep.
+       </p>
+       <div class="command">
+        <code>
+         .lb / .leaderboard [Idol/Group/Rarity/Code]
+        </code>
+        <p>
+         Displays YooYeon's leaderboard. Cards and
+         <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+         are shown if no filter is added. The leaderboard displays the global Top 5.
+        </p>
+       </div>
+       <div class="command">
+        <code>
+         .lb hide / .lb unhide
+        </code>
+        <p>
+         Hides or unhides you from all leaderboards.
+        </p>
+       </div>
+      </article>
+     </div>
+    </section>
+    <div class="notice-panel">
+     <span class="notice-icon">
+      🐰
+     </span>
+     <div>
+      <h2>
+       Command tip
+      </h2>
+      <p>
+       Commands shown here are written as provided in the guide. If a command or feature does not work for you, check the help-desk channel.
+      </p>
+     </div>
+    </div>
+
+<section class="guide-section" id="arcade-commands">
+
+    <div class="section-heading">
+        <span>08 / ARCADE</span>
+        <h2>Arcade Commands</h2>
+        <p>
+            Play YooYeon's mini-games, win cards and earn rewards. 
+        </p>
+    </div>
+
+    <div class="two-col">
+
+        <!-- SPIN -->
+        <article class="guide-card">
+            <h3>Spin</h3>
+
+            <div class="command">
+                <code>.spin [CODE]</code>
+                <p>
+                    Starts a spin using a card from your inventory.
+                    The card is exchanged for a Spin Ticket.
+                </p>
+            </div>
+
+            <div class="command">
+                <p>
+                    YooYeon presents 16 covered cards. Choose one using
+                    the buttons below the embed. Your selected card is
+                    revealed and replaces the card you used for the spin.
+                </p>
+            </div>
+
+            <div class="tip">
+                <strong>Spin rules</strong>
+                <ul>
+                    <li>There is a 1% chance of obtaining a SECRET card.</li>
+                    <li>You have 3 Spin Tickets in total.</li>
+                    <li>Each ticket has its own 24-hour cooldown.</li>
+                    <li>Your Avoid list is considered when selecting the 16 cards.</li>
+                    <li>Your original card is removed and the revealed card is added to your inventory.</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- GUESS THE IDOL -->
+        <article class="guide-card">
+            <h3>Guess the Idol</h3>
+
+            <div class="command">
+                <code>.gti</code>
+                <p>
+                    Starts a Guess the Idol round. YooYeon displays an
+                    image of an idol, and you must type their name in chat.
+                </p>
+            </div>
+
+            <div class="tip">
+                <strong>Game rules</strong>
+                <ul>
+                    <li>Correct answers reward 50 <img class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" alt="COMO">.</li>
+                    <li>You get 1 guess per round.</li>
+                    <li>You have 30 seconds to answer.</li>
+                    <li>You can play 3 rounds before the 10-minute cooldown.</li>
+                    <li>Answers are case insensitive.</li>
+                    <li>A wrong answer or timeout ends the round and reveals the correct idol.</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- GUESS THE GROUP -->
+        <article class="guide-card">
+            <h3>Guess the Group</h3>
+
+            <div class="command">
+                <code>.gtg</code>
+                <p>
+                    Starts a Guess the Group round. YooYeon displays an
+                    image of a group, and you must type its name in chat.
+                </p>
+            </div>
+
+            <div class="tip">
+                <strong>Game rules</strong>
+                <ul>
+                    <li>Correct answers reward 50 <img class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" alt="COMO">.</li>
+                    <li>You get 1 guess per round.</li>
+                    <li>You have 30 seconds to answer.</li>
+                    <li>You can play 3 rounds before the 10-minute cooldown.</li>
+                    <li>Answers are case insensitive.</li>
+                    <li>A wrong answer or timeout ends the round and reveals the correct group.</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- MEMORY -->
+        <article class="guide-card">
+            <h3>Memory</h3>
+
+            <div class="command">
+                <code>.memory</code>
+                <p>
+                    Begins a memory game with 16 cards containing
+                    8 matching pairs. All cards are revealed for
+                    1 second before being flipped over.
+                </p>
+            </div>
+
+            <div class="command">
+                <p>
+                    Use the numbered buttons to flip two cards at a time.
+                    Every successfully matched pair is immediately
+                    added to your inventory.
+                </p>
+            </div>
+
+            <div class="tip">
+                <strong>Game rules</strong>
+                <ul>
+                    <li>You can make up to 3 mistakes. The game ends after your third mistake.</li>
+                    <li>Every successfully matched card is yours to keep, even if you do not complete the board.</li>
+                    <li>There is no separate COMO reward.</li>
+                    <li>Memory has a 1-hour cooldown.</li>
+                    <li>Your Avoid list is considered when the board is created.</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- HUNT -->
+        <article class="guide-card">
+            <h3>Hunt</h3>
+
+            <div class="command">
+                <code>.huntgame</code>
+                <p>
+                    Starts a Hunt game. YooYeon displays an edited
+                    version of a card. Identify the card and type
+                    its CODE in chat.
+                </p>
+            </div>
+
+            <div class="tip">
+                <strong>Game rules</strong>
+                <ul>
+                    <li>You have up to 3 attempts.</li>
+                    <li>You have 30 seconds to answer each attempt.</li>
+                    <li>The first attempt is the hardest and has the highest-value rarity rates.</li>
+                    <li>After a wrong guess, the card changes and the next attempt becomes easier, but its rarity rates become less valuable.</li>
+                    <li>If all 3 attempts are unsuccessful, the game ends without a reward.</li>
+                    <li>Hunt has a 15-minute cooldown.</li>
+                    <li>Your Avoid list is considered when cards are selected.</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- CHAIN -->
+        <article class="guide-card">
+            <h3>Chain</h3>
+
+            <div class="command">
+                <code>.chaingame</code>
+                <p>
+                    Starts a Chain game with a COMMON card.
+                    Choose whether to KEEP your current card
+                    or CONTINUE the chain.
+                </p>
+            </div>
+
+            <div class="command">
+                <p>
+                    KEEP ends the game and adds your current card
+                    to your inventory. CONTINUE gives up your
+                    current card and risks it for the next card.
+                    Your rarity can increase or decrease.
+                </p>
+            </div>
+
+            <div class="tip">
+                <strong>Game rules</strong>
+                <ul>
+                    <li>A chain can be continued up to 15 times.</li>
+                    <li>If your chain breaks, you receive nothing.</li>
+                    <li>Once LEGENDARY is reached, continuing gives you a low chance of reaching SECRET.</li>
+                    <li>If you reach SECRET, you must keep it and the chain ends.</li>
+                    <li>Chain has a 10-minute cooldown.</li>
+                    <li>Your Avoid list is considered when cards are selected.</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- DRAFT -->
+        <article class="guide-card">
+            <h3>Draft</h3>
+
+            <div class="command">
+                <code>.draftgame</code>
+                <p>
+                    Starts a Draft game. YooYeon presents 3 covered
+                    card options across 6 rounds.
+                </p>
+            </div>
+
+            <div class="command">
+                <p>
+                    Each round, YooYeon gives you 1 fact about each
+                    covered card. Use the facts to choose which card
+                    you want to add to your Draft. There are no
+                    right or wrong picks.
+                </p>
+            </div>
+
+            <div class="command">
+                <p>
+                    After choosing, all 3 cards are briefly revealed.
+                    Your chosen card enters your Draft while the other
+                    two are discarded. After Round 6, all 6 drafted
+                    cards are revealed. Choose 1 card as your final reward.
+                </p>
+            </div>
+
+            <div class="tip">
+                <strong>Game rules</strong>
+                <ul>
+                    <li>Only your final choice is added to your inventory.</li>
+                    <li>The same card can appear again in a later round, so your Draft can contain duplicates.</li>
+                    <li>Draft has a 1-hour cooldown.</li>
+                    <li>Your Avoid list is considered when Draft cards are selected.</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- VAULT -->
+        <article class="guide-card">
+            <h3>Vault</h3>
+
+            <div class="command">
+                <code>.vaultgame</code>
+                <p>
+                    Starts a Vault game. Choose your difficulty:
+                    EASY, MEDIUM or HARD.
+                </p>
+            </div>
+
+            <div class="command">
+                <p>
+                    Crack the vault by guessing its secret 4-digit
+                    PIN code. Type your guess in chat and YooYeon
+                    will provide clues based on your difficulty.
+                </p>
+            </div>
+
+            <div class="tip">
+                <strong>PIN rules</strong>
+                <ul>
+                    <li>The PIN contains 4 digits with no repeated digits.</li>
+                    <li>The PIN can begin with 0.</li>
+                    <li>You have 60 seconds for each attempt.</li>
+                    <li>Invalid PINs do not consume an attempt.</li>
+                </ul>
+            </div>
+
+            <div class="tip">
+                <strong>Difficulty levels</strong>
+                <ul>
+                    <li><strong>EASY:</strong> 10 attempts. Shows correctly placed, wrongly placed and incorrect digits.</li>
+                    <li><strong>MEDIUM:</strong> 7 attempts. Shows correctly placed and wrongly placed digits.</li>
+                    <li><strong>HARD:</strong> 5 attempts. Only shows how many guessed digits exist somewhere in the PIN.</li>
+                    <li>HARD mode has a guaranteed SECRET reward.</li>
+                </ul>
+            </div>
+
+            <div class="tip">
+                <strong>Additional rules</strong>
+                <ul>
+                    <li>If you run out of attempts or time, you get caught and receive no rewards.</li>
+                    <li>Vault has a shared 3-hour cooldown across all difficulties.</li>
+                    <li>Your Avoid list is considered when reward cards are selected.</li>
+                </ul>
+            </div>
+        </article>
+
+    </div>
+</section>
+    
+   </div>
+    <dialog aria-labelledby="dialog-title" class="command-dialog" id="command-dialog">
+     <div class="dialog-topbar">
+      <div>
+       <span class="eyebrow">
+       wow a new window!
+       </span>
+       <h2 id="dialog-title">
+        Commands
+       </h2>
+      </div>
+      <button aria-label="Close command window" class="dialog-close" id="dialog-close" type="button">
+       ×
+      </button>
+     </div>
+     <div class="dialog-content" id="dialog-content">
+     </div>
+    </dialog>
+    
+  </main>
+  <footer>
+   MADE WITH ♡ FOR THE YOOYEON COMMUNITY by @nakamotoyutas 
+  </footer>
+  <script>
+   (() => {
+  const sections=[...document.querySelectorAll("main .guide-section")];
+  const grid=document.getElementById("command-category-grid");
+  const search=document.getElementById("command-search");
+  const panel=document.getElementById("search-results-panel");
+  const list=document.getElementById("search-results-list");
+  const count=document.getElementById("search-result-count");
+  const dialog=document.getElementById("command-dialog");
+  const title=document.getElementById("dialog-title");
+  const content=document.getElementById("dialog-content");
+  const close=document.getElementById("dialog-close");
+
+  const openSection=(section,focusText="")=>{
+    title.textContent=section.querySelector(".section-heading h2")?.textContent.trim()||"Commands";
+    content.replaceChildren();
+    const clone=section.cloneNode(true);
+    clone.hidden=false;
+    clone.querySelector(".section-heading")?.remove();
+    clone.querySelectorAll("[hidden]").forEach(el=>el.hidden=false);
+    content.append(clone);
+    dialog.showModal();
+    if(focusText){
+      const target=[...content.querySelectorAll(".command")].find(el=>el.textContent.toLowerCase().includes(focusText.toLowerCase()));
+      if(target){target.classList.add("search-hit");target.scrollIntoView({block:"center",behavior:"smooth"});}
+    }
+  };
+
+  sections.forEach((section,i)=>{
+    const heading=section.querySelector(".section-heading");
+    const category=heading?.querySelector("h2")?.textContent.trim()||section.id;
+    const description=heading?.querySelector("p")?.textContent.trim()||"Browse commands in this category.";
+    const total=section.querySelectorAll(".command").length;
+    const button=document.createElement("button");
+    button.type="button";button.className="category-tile";
+    const number=document.createElement("span");number.className="category-number";number.textContent=String(i+1).padStart(2,"0");
+    const copy=document.createElement("span");copy.className="category-copy";
+    const strong=document.createElement("strong");strong.textContent=category;
+    const small=document.createElement("small");small.textContent=description;
+    const em=document.createElement("em");em.textContent=`${total} command entries`;
+    copy.append(strong,small,em);
+    const arrow=document.createElement("span");arrow.className="category-arrow";arrow.textContent="↗";
+    button.append(number,copy,arrow);button.addEventListener("click",()=>openSection(section));
+    grid.append(button);
+  });
+
+  const entries=sections.flatMap(section=>[...section.querySelectorAll(".command")].map(command=>({section,command})));
+  const runSearch=()=>{
+    const q=search.value.trim().toLowerCase();
+    panel.hidden=!q;list.replaceChildren();
+    if(!q)return;
+    const matches=entries.filter(({section,command})=>(command.textContent+" "+section.querySelector(".section-heading h2")?.textContent).toLowerCase().includes(q));
+    count.textContent=`${matches.length} match${matches.length===1?"":"es"}`;
+    if(!matches.length){const empty=document.createElement("p");empty.className="no-results";empty.textContent="No commands found. Try .drop, .savings or .arcade.";list.append(empty);return;}
+    matches.forEach(({section,command})=>{
+      const button=document.createElement("button");button.type="button";button.className="search-result";
+      const code=document.createElement("code");code.textContent=command.querySelector("code")?.textContent.trim()||"Command";
+      const desc=document.createElement("span");desc.textContent=command.querySelector("p")?.textContent.trim()||"";
+      const meta=document.createElement("small");meta.textContent=section.querySelector(".section-heading h2")?.textContent.trim()||"";
+      button.append(code,desc,meta);button.addEventListener("click",()=>openSection(section,code.textContent));list.append(button);
+    });
+  };
+  search?.addEventListener("input",runSearch);
+  close?.addEventListener("click",()=>dialog.close());
+  dialog?.addEventListener("click",event=>{if(event.target===dialog)dialog.close();});
+})(); 
+  </script>
+ </body>
+</html> 

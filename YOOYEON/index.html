@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+    <link rel="icon" type="image/png" href="favicon.png">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   YooYeon Guide
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;family=Press+Start+2P&amp;display=swap" rel="stylesheet"/>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="topbar">
+   <a class="brand" href="index.html">
+    <img alt="" class="brand-bunny" src="assets/icon-bunny.png"/>
+    <span>
+     YOOYEON
+     <span class="brand-heart">
+      ♥
+     </span>
+    </span>
+   </a>
+   <input class="menu-check" id="menu-check" type="checkbox"/>
+   <label aria-label="Toggle navigation" class="menu-toggle" for="menu-check">
+    ☰
+   </label>
+   <nav class="nav-links">
+    <a href="index.html">
+     Home
+    </a>
+    <a href="commands.html">
+     Commands
+    </a>
+    <a href="cards.html">
+     Cards
+    </a>
+    <a href="economy.html">
+     Economy
+    </a>
+    <a href="trade.html">
+     Trade &amp; Shop
+    </a>
+    <a href="kofi.html">
+     Ko-fi
+    </a>
+   </nav>
+   <a class="invite-button" href="https://discord.gg/yooyeonbot" rel="noopener" target="_blank">
+    Join Support Server ↗
+   </a>
+  </header>
+  <main>
+   <section class="page-hero">
+    <p class="eyebrow">
+     YOOYEON GUIDE
+    </p>
+    <h1>
+     Welcome
+    </h1>
+    <p>
+     A cute little manual for your YooYeon adventure.
+    </p>
+   </section>
+   <section class="home-hero">
+    <div class="hero-copy">
+     <p class="eyebrow">
+      WELCOME TO YOOYEON
+     </p>
+     <h2>
+      YOOYEON
+      <span>
+       ♥
+      </span>
+      <br/>
+      BOT GUIDE
+     </h2>
+     <p class="hero-description">
+      Your all-in-one guide to YooYeon, the K-pop card collecting bot.
+     </p>
+     <div class="hero-actions">
+      <a class="primary-button" href="commands.html">
+       Explore Commands ↗
+      </a>
+      <a class="secondary-button" href="trade.html">
+       Trade Guide ↓
+      </a>
+     </div>
+     <p class="hero-note">
+      COLLECT • TRADE • PLAY
+     </p>
+    </div>
+   </section>
+   <section class="category-grid">
+    <a class="category-card" href="commands.html">
+     <img alt="" class="category-icon" src="assets/icon-commands.svg"/>
+     <strong>
+      Commands
+     </strong>
+     
+    </a>
+    <a class="category-card" href="cards.html">
+     <img alt="" class="category-icon" src="assets/icon-cards.svg"/>
+     <strong>
+      Cards
+     </strong>
+     <small>
+      Rarities, collections &amp; management
+     </small>
+    </a>
+    <a class="category-card" href="economy.html">
+     <img alt="" class="category-icon" src="assets/icon-economy.svg"/>
+     <strong>
+      Economy
+     </strong>
+     <small>
+      <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+      , savings &amp; shops
+     </small>
+    </a>
+    <a class="category-card" href="trade.html">
+     <img alt="" class="category-icon" src="assets/icon-trade.svg"/>
+     <strong>
+      Trade &amp; Shop
+     </strong>
+     <small>
+      Values and price limits
+     </small>
+    </a>
+    <a class="category-card" href="kofi.html">
+     <img alt="" class="category-icon" src="assets/icon-support.svg"/>
+     <strong>
+      Ko-fi Support
+     </strong>
+     <small>
+      Supporter tiers &amp; perks
+     </small>
+    </a>
+   </section>
+   <div class="notice-panel">
+    <img alt="" class="notice-icon" src="assets/icon-support.svg"/>
+    <div>
+     <h2>
+      Need more help?
+     </h2>
+     <p>
+      This guide contains the provided information about playing YooYeon. For additional questions, please refer to the help-desk channel in the support server. You can also DM
+      <b>
+       @xprime_nemesis
+      </b>
+      on Discord.
+     </p>
+    </div>
+   </div>
+  </main>
+  <footer>
+   MADE WITH ♡ FOR THE YOOYEON COMMUNITY BY @nakamotoyutas
+  </footer>
+  <script>
+   (()=>{const sections=[...document.querySelectorAll('main .guide-section')];const nav=document.getElementById('section-jump-links');if(nav){sections.forEach((section,i)=>{if(!section.id)return;const title=section.querySelector('.section-heading h2')?.textContent?.trim()||section.id;const a=document.createElement('a');a.href='#'+section.id;a.textContent=title;nav.appendChild(a);});}const search=document.getElementById('command-search');if(search){const entries=[...document.querySelectorAll('.command')];search.addEventListener('input',()=>{const q=search.value.trim().toLowerCase();entries.forEach(entry=>{entry.hidden=!!q&&!entry.textContent.toLowerCase().includes(q);});sections.forEach(section=>{const cards=[...section.querySelectorAll('.guide-card')];cards.forEach(card=>{const commands=[...card.querySelectorAll('.command')];const hasVisible=commands.some(c=>!c.hidden);card.hidden=!!q&&!hasVisible;});section.hidden=!!q&&!section.querySelector('.guide-card:not([hidden])');});});}})();
+  </script>
+ </body>
+</html>

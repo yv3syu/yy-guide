@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+    <link rel="icon" type="image/png" href="favicon.png">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   YooYeon Guide
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;family=Press+Start+2P&amp;display=swap" rel="stylesheet"/>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="topbar">
+   <a class="brand" href="index.html">
+    <img alt="" class="brand-bunny" src="assets/icon-bunny.png"/>
+    <span>
+     YOOYEON
+     <span class="brand-heart">
+      ♥
+     </span>
+    </span>
+   </a>
+   <input class="menu-check" id="menu-check" type="checkbox"/>
+   <label aria-label="Toggle navigation" class="menu-toggle" for="menu-check">
+    ☰
+   </label>
+   <nav class="nav-links">
+    <a href="index.html">
+     Home
+    </a>
+    <a href="commands.html">
+     Commands
+    </a>
+    <a href="cards.html">
+     Cards
+    </a>
+    <a href="economy.html">
+     Economy
+    </a>
+    <a href="trade.html">
+     Trade &amp; Shop
+    </a>
+    <a href="kofi.html">
+     Ko-fi
+    </a>
+   </nav>
+   <a class="invite-button" href="https://discord.gg/yooyeonbot" rel="noopener" target="_blank">
+    Join Support Server ↗
+   </a>
+  </header>
+  <main>
+   <section class="page-hero">
+    <p class="eyebrow">
+     YOOYEON GUIDE
+    </p>
+    <h1>
+     Economy &amp; Shops
+    </h1>
+    <p>
+     Understand
+     <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+     , savings, packs, rewards and YooYeon's rotating shop.
+    </p>
+   </section>
+   <section class="guide-section" id="como">
+    <div class="section-heading">
+     <span>
+      01 / CURRENCY
+     </span>
+     <h2>
+      <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+     </h2>
+     <p>
+      YooYeon's main currency.
+     </p>
+    </div>
+    <div class="two-col">
+     <article class="guide-card">
+      <h3>
+       Earn &amp; use
+       <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+      </h3>
+      <p class="intro">
+       <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+       is YooYeon's main currency. It can be earned through rewards, games, voiding cards and other systems. It can be spent on albums, shops, packs and Decos.
+      </p>
+      <div class="command">
+       <code>
+        .balance / .bal [user]
+       </code>
+       <p>
+        Displays your current
+        <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+        balance. Mentioning another player displays their available wallet balance.
+       </p>
+      </div>
+      <div class="command">
+       <code>
+        .pay [user] [amount]
+       </code>
+       <p>
+        Pays
+        <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+        from your balance to another player.
+       </p>
+      </div>
+      <div class="command">
+       <code>
+        .daily
+       </code>
+       <p>
+        Gives 400
+        <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+        daily alongside 1 card. The
+        <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+        reward increases by 50 for every additional streak day, up to the 10,000
+        <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+        daily limit.
+       </p>
+      </div>
+      <div class="command">
+       <code>
+        .weekly
+       </code>
+       <p>
+        Gives 2,500
+        <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+        weekly alongside 3 different cards.
+       </p>
+      </div>
+     </article>
+     <article class="guide-card">
+      <h3>
+       Savings
+      </h3>
+      <p class="intro">
+       Savings lets you separate
+       <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+       from your normal wallet.
+       <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+       stored in Savings is protected from ordinary purchases and spending.
+      </p>
+      <div class="big-stat">
+       <strong>
+        0.01%
+       </strong>
+       <span>
+        daily interest
+       </span>
+      </div>
+      <div class="command">
+       <code>
+        .savings
+       </code>
+       <p>
+        Displays your Savings balance and information.
+       </p>
+      </div>
+      <div class="command">
+       <code>
+        .savings add [amount]
+       </code>
+       <p>
+        Transfers
+        <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+        from your wallet into Savings.
+       </p>
+      </div>
+      <div class="command">
+       <code>
+        .savings remove [amount]
+       </code>
+       <p>
+        Transfers
+        <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+        from Savings back into your wallet.
+       </p>
+      </div>
+     </article>
+    </div>
+   </section>
+   <section class="guide-section" id="void">
+    <div class="section-heading">
+     <span>
+      02 / CARD VALUES
+     </span>
+     <h2>
+      Void Values
+     </h2>
+     <p>
+      Permanently exchange cards for
+      <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+      .
+     </p>
+    </div>
+    <article class="guide-card">
+     <h3>
+      <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+      per voided card
+     </h3>
+     <table class="value-table">
+      <thead>
+       <tr>
+        <th>
+         Rarity
+        </th>
+        <th>
+         <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+         value
+        </th>
+       </tr>
+      </thead>
+      <tbody>
+       <tr>
+        <td>
+         COMMON
+        </td>
+        <td>
+         100
+         <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         RARE
+        </td>
+        <td>
+         200
+         <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         EPIC
+        </td>
+        <td>
+         300
+         <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         SPECIAL
+        </td>
+        <td>
+         400
+         <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         LEGENDARY
+        </td>
+        <td>
+         500
+         <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         MYTHIC
+        </td>
+        <td>
+         600
+         <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         SECRET
+        </td>
+        <td>
+         700
+         <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         CUSTOM
+        </td>
+        <td>
+         800
+         <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         UNIQUE
+        </td>
+        <td>
+         Not voidable
+        </td>
+       </tr>
+      </tbody>
+     </table>
+     <div class="command">
+      <code>
+       .void [code] [amount] [code] [amount] ...
+      </code>
+      <p>
+       Permanently removes cards from your inventory in exchange for
+       <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+       . Multiple code and amount pairs can be used.
+      </p>
+     </div>
+    </article>
+   </section>
+   <section class="guide-section" id="packs">
+    <div class="section-heading">
+     <span>
+      03 / PACKS
+     </span>
+     <h2>
+      Card Packs
+     </h2>
+     <p>
+      Bundles with specific guaranteed rarities.
+     </p>
+    </div>
+    <div class="two-col">
+     <article class="guide-card">
+      <h3>
+       Pack commands
+      </h3>
+      <div class="command">
+       <code>
+        .packs
+       </code>
+       <p>
+        Displays the Packs you currently own.
+       </p>
+      </div>
+      <div class="command">
+       <code>
+        .pack shop
+       </code>
+       <p>
+        Displays the Pack Shop.
+       </p>
+      </div>
+      <div class="command">
+       <code>
+        .pack buy [pack] [quantity]
+       </code>
+       <p>
+        Buys one or multiple Packs.
+       </p>
+      </div>
+      <div class="command">
+       <code>
+        .pack gift [@user] [pack] [amount]
+       </code>
+       <p>
+        Gifts your owned Packs to another player.
+       </p>
+      </div>
+      <div class="command">
+       <code>
+        .pack open [pack/all] or [pack + amount/all]
+       </code>
+       <p>
+        Opens owned Packs. Cards are immediately added to your inventory.
+       </p>
+      </div>
+     </article>
+     <article class="guide-card">
+      <h3>
+       Pack notes
+      </h3>
+      <p class="intro">
+       Packs that include MYTHIC can reward non-public MYTHIC cards from current and older events.
+      </p>
+      <p class="intro">
+       Packs can be earned through the Pack Shop, Challenges or Training Milestones.
+      </p>
+      <div class="tip">
+       For the maximum listed player-shop prices of packs, see the Trade &amp; Shop page.
+      </div>
+     </article>
+    </div>
+   </section>
+   <section class="guide-section" id="shop">
+    <div class="section-heading">
+     <span>
+      04 / YOOYEON SHOP
+     </span>
+     <h2>
+      YooYeon's Global Shop
+     </h2>
+     <p>
+      A rotating shop that sells cards on a daily schedule.
+     </p>
+    </div>
+    <article class="guide-card">
+     <h3>
+      🏪 Shop rotations
+     </h3>
+     <ul class="detail-list">
+      <li>
+       <b>
+        Monday–Friday:
+       </b>
+       YooYeon sells 5 cards, one of each regular rarity.
+      </li>
+      <li>
+       <b>
+        Saturday–Sunday:
+       </b>
+       YooYeon sells 10 cards, two per regular rarity.
+      </li>
+      <li>
+       <b>
+        Daily special hour:
+       </b>
+       For 1 hour, the whole shop becomes LEGENDARY.
+      </li>
+      <li>
+       <b>
+        Weekend chance:
+       </b>
+       YooYeon has a small chance to sell a SECRET card.
+      </li>
+     </ul>
+     <div class="command">
+      <code>
+       .yyshop
+      </code>
+      <p>
+       Views YooYeon's current Shop. It is automatically updated and sent in the ✦﹒yooyeon-shop channel.
+      </p>
+     </div>
+     <div class="command">
+      <code>
+       .yyshop buy [code] [amount]
+      </code>
+      <p>
+       Buys a card from YooYeon's shop.
+      </p>
+     </div>
+     <div class="command">
+      <code>
+       .yyshop reminder set (ping)
+      </code>
+      <p>
+       Sets up notifications for all YooYeon Shop rotations.
+      </p>
+     </div>
+    </article>
+   </section>
+   <section class="guide-section" id="challenges">
+    <div class="section-heading">
+     <span>
+      05 / REWARDS
+     </span>
+     <h2>
+      Challenges &amp; Training Income
+     </h2>
+     <p>
+      Earn rewards through activity and card progression.
+     </p>
+    </div>
+    <div class="two-col">
+     <article class="guide-card">
+      <h3>
+       🎯 Challenges
+      </h3>
+      <p class="intro">
+       Daily challenges consist of 3 challenges that are different for every player and change daily. Weekly challenges consist of 7 challenges that are the same for every player and change weekly. Rewards are based on difficulty.
+      </p>
+      <div class="command">
+       <code>
+        .challenges
+       </code>
+       <p>
+        Views your Daily and Weekly challenges with their rewards.
+       </p>
+      </div>
+      <p class="intro">
+       YooYeon sends a DM for every completed challenge.
+      </p>
+     </article>
+     <article class="guide-card">
+      <h3>
+       Training &amp; performance
+      </h3>
+      <div class="command">
+       <code>
+        .training
+       </code>
+       <p>
+        Assign cards to 3 slots and send them into training sessions to earn XP and level them up. Longer sessions earn more XP. Higher-value cards need more XP.
+       </p>
+      </div>
+      <div class="command">
+       <code>
+        .perform / .performance
+       </code>
+       <p>
+        Use levelled cards to earn
+        <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+        . Each performance lasts 12 hours. Higher rarity and level earn more
+        <img alt="COMO" class="como-emote" src="https://cdn.discordapp.com/emojis/1544365316878897212.webp?size=80" title="COMO"/>
+        . Cards currently training cannot perform.
+       </p>
+      </div>
+      <div class="tip">
+       Training and Performance can be cancelled without rewards, but without a cooldown. You can restart a session.
+      </div>
+     </article>
+    </div>
+   </section>
+  </main>
+  <footer>
+   MADE WITH ♡ FOR THE YOOYEON COMMUNITY by @nakamotoyutas
+  </footer>
+  <script>
+   (()=>{const sections=[...document.querySelectorAll('main .guide-section')];const nav=document.getElementById('section-jump-links');if(nav){sections.forEach((section,i)=>{if(!section.id)return;const title=section.querySelector('.section-heading h2')?.textContent?.trim()||section.id;const a=document.createElement('a');a.href='#'+section.id;a.textContent=title;nav.appendChild(a);});}const search=document.getElementById('command-search');if(search){const entries=[...document.querySelectorAll('.command')];search.addEventListener('input',()=>{const q=search.value.trim().toLowerCase();entries.forEach(entry=>{entry.hidden=!!q&&!entry.textContent.toLowerCase().includes(q);});sections.forEach(section=>{const cards=[...section.querySelectorAll('.guide-card')];cards.forEach(card=>{const commands=[...card.querySelectorAll('.command')];const hasVisible=commands.some(c=>!c.hidden);card.hidden=!!q&&!hasVisible;});section.hidden=!!q&&!section.querySelector('.guide-card:not([hidden])');});});}})();
+  </script>
+ </body>
+</html>
